@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.MarketDesk" parent="Theme.MarketDeskBase">
+        <item name="android:windowSplashScreenBackground">@color/marketdesk_launcher_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/marketdesk_launcher</item>
+    </style>
+</resources>
