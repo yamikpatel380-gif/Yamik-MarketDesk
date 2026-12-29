@@ -1,0 +1,18 @@
+<resources>
+    <style name="Theme.MarketDeskBase" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#B4FA55</item>
+        <item name="colorOnPrimary">#111B07</item>
+        <item name="colorSecondary">#10B981</item>
+        <item name="colorSurface">#111612</item>
+        <item name="colorOnSurface">#F5FFF7</item>
+        <item name="colorError">#FF6262</item>
+        <item name="android:windowBackground">#050706</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="Theme.MarketDesk" parent="Theme.MarketDeskBase" />
+    <string name="app_name">Yamik MarketDesk</string>
+</resources>

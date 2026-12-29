@@ -1,0 +1,5 @@
+<resources>
+    <bool name="marketdesk_uses_supplied_logo">true</bool>
+    <color name="marketdesk_launcher_background">#000000</color>
+    <item name="marketdesk_logo" type="drawable">@drawable/marketdesk_official</item>
+</resources>
